@@ -4,12 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Timelapse by MKH — Android Time-Lapse Camera App</title>
+  <link rel="icon" type="image/png" href="logo.png" />
   <style>
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0e1116; color: #f1f5f9; margin: 0; padding: 32px 20px; line-height: 1.65; }
     .container { max-width: 840px; margin: 0 auto; background: #161b22; border: 1px solid #2a313c; border-radius: 14px; padding: 32px; }
+    .hero { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 18px; }
+    .logo { width: 84px; height: 84px; border-radius: 20px; border: 1px solid #303947; background: #000; object-fit: cover; }
+    .download-btn { display: inline-block; margin-top: 8px; padding: 12px 22px; background: #ffb300; color: #0b0d12; font-weight: 700; text-decoration: none; border-radius: 10px; }
+    .download-btn:hover { background: #ffc133; }
     h1, h2 { color: #ffb300; margin-top: 0; }
     h2 { margin-top: 28px; font-size: 1.2rem; }
-    .badge { display: inline-block; background: #1f2630; border: 1px solid #303947; color: #cbd5e1; padding: 4px 10px; border-radius: 999px; font-size: 0.85rem; margin-bottom: 14px; }
+    .badge { display: inline-block; background: #1f2630; border: 1px solid #303947; color: #cbd5e1; padding: 4px 10px; border-radius: 999px; font-size: 0.85rem; margin-bottom: 8px; }
     .card { display: block; padding: 15px 18px; margin: 12px 0; background: #1f2630; border: 1px solid #303947; border-radius: 10px; color: #f8fafc; text-decoration: none; font-weight: 600; }
     .card:hover { border-color: #ffb300; }
     .notice { background: #1a222d; border-left: 4px solid #ffb300; padding: 14px 18px; border-radius: 8px; margin: 16px 0; }
@@ -19,15 +24,23 @@
     .muted { color: #94a3b8; font-size: 0.95rem; }
     hr { border: 0; border-top: 1px solid #2a313c; margin: 28px 0; }
   </style>
-</head> <meta name="google-site-verification" content="37GC36YAcipqwy21JUfmQ7BpMfccNYXrY0fU4Ks1NfU" />
+</head>
 <body>
   <div class="container">
-    <span class="badge">Android Utility App • Package ID: <code>com.khanhho.timelapse</code></span>
-    <h1>Timelapse by MKH</h1>
+    <div class="hero">
+      <img class="logo" src="logo.png" alt="Timelapse by MKH Logo" />
+      <div>
+        <span class="badge">Android Utility App • Package ID: <code>com.khanhho.timelapse</code></span>
+        <h1 style="margin-bottom: 4px;">Timelapse by MKH</h1>
+      </div>
+    </div>
     <p>
       <strong>Timelapse by MKH</strong> is a dedicated Android photography utility designed for capturing real-world
       <strong>time-lapse photo sequences</strong> (such as clouds, sunsets, cityscapes, plants, and outdoor scenes)
       using the user's physical smartphone camera hardware.
+    </p>
+    <p>
+      <a class="download-btn" href="https://github.com/mkhcreator19/TimeLapse-by-MKH/blob/main/app-release.apk">Download Android APK (v1.0.0) / Tải xuống APK</a>
     </p>
 
     <h2>1. App Purpose &amp; Core Features</h2>
